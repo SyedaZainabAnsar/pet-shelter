@@ -1,4 +1,4 @@
-const API_URL = 'https://pet-shelter-vercel.vercel.app';
+const API_URL = 'https://pet-shelter-vercel.vercel.app/api/pets';
 
 async function request(path = '', options = {}) {
   let response;
@@ -11,7 +11,7 @@ async function request(path = '', options = {}) {
       }
     });
   } catch {
-    throw new Error('Cannot connect to the backend. Make sure your backend server is running on port 3000.');
+    throw new Error('Cannot connect to the backend. Please try again.');
   }
 
   const data = await response.json().catch(() => ({}));
