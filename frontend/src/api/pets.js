@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3000/api/pets';
+const API_URL = 'https://pet-shelter-vercel.vercel.app';
 
 async function request(path = '', options = {}) {
   let response;
